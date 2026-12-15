@@ -4,13 +4,16 @@ Component library
 .. toctree::
    :hidden:
 
+   gc
    ec
-   fgc
    mmi
-   mzi
-   mr
-   heater
+   crossing
+   mzm
    pm
+   heater
+   waveguide_terminator
+   mr
+
 
 
 

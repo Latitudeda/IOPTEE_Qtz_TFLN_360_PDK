@@ -6,8 +6,8 @@ project = 'IOPTEE_Qtz_TFLN_360 PDK documentation'
 copyright = '2025, Latitudeda.com'
 author = 'latitudeda.com'
 
-release = '1.0'
-version = '1.0'
+release = '1.1'
+version = '1.1'
 
 # -- General configuration
 

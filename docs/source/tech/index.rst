@@ -1,7 +1,7 @@
 Technology setting
 ========================
 
-The technology in IOPTEE_Qtz_TFLN_360 holds a number of common configuration files dealing with process and layout display, such as:
+The technology in **IOPTEE_Qtz_TFLN_360 PDK** holds a number of common configuration files dealing with process and layout display, such as:
 
 
 
@@ -10,6 +10,7 @@ The technology in IOPTEE_Qtz_TFLN_360 holds a number of common configuration fil
 
    auto_link
    auto_transition
+   auto_vias
    bands
    device
    gdsii
@@ -18,6 +19,7 @@ The technology in IOPTEE_Qtz_TFLN_360 holds a number of common configuration fil
    metrics
    terminal
    wg
+   metal
 
 
 
