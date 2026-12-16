@@ -1,7 +1,7 @@
 PDK structure
 ======================
 
-Process Design Kit (PDK) is a tool for designated users to generate circuit layouts based on IOPTEE design rules and technology settings.
+Process Design Kit (PDK) is a tool for designated users to generate circuit layouts based on **IOPTEE** design rules and technology settings.
 
 ``IOPTEE_Qtz_TFLN_360_V1p1_Latitudeda`` package includes five subfolders: ``components``, ``examples``, ``schematic``, ``symbols`` and ``technology``.
 
@@ -9,7 +9,7 @@ Process Design Kit (PDK) is a tool for designated users to generate circuit layo
 
     * Fixed cells: All fixed cells, including ``Edge Coupler``, ``Grating Coupler`` and ``MultiMode Interferometer``, are named and designed by **IOPTEE** and cannot be changed.
 
-    * Parametrized cells (PCells): Designed by **IOPTEE**, including ``Heater``, ``Mach-Zehnder interferometer``, ``Microring``, ``Mach-Zehnder Modulator`` and  ``Phase Modulator``. Designed by **LDA**, including ``Bend``, ``Straight``, ``Bondpad``, etc. Please see ``gpdk > components`` for more designed components by **LDA**.
+    * Parametrized cells (PCells): Designed by **IOPTEE**, including ``Heater``, ``Microring``, ``Mach-Zehnder Modulator`` and  ``Phase Modulator``. Designed by **LDA**, including ``Bend``, ``Straight``, ``Bondpad``, etc. Please see ``gpdk > components`` for more designed components by **LDA**.
 
 * ``examples``
 
@@ -25,11 +25,12 @@ Process Design Kit (PDK) is a tool for designated users to generate circuit layo
 
 * ``technology``
 
-    * Store the technology setting which matched the IOPTEE design rules. We recommend users not to change the settings in technology folder.
+    * Store the technology setting which matched the **IOPTEE** design rules. We recommend users not to change the settings in technology folder.
 
     * See chapter ``Technology setting`` for more specific definition.
 
 * ``IOPTEE_Qtz_TFLN_360_V1p1_Latitudeda.lyp`` : This file allows layout tools e.g. KLayout to recognize the layer information when displaying gds file to the layout tool.
 
     .. image:: ../images/lyp.png
-
+       :width: 50%
+       :align: center
