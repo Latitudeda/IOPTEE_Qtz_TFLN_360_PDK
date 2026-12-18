@@ -8,16 +8,16 @@ pm_y_1310_BB
 +------------------+----------------------+-------------+------------------------------------------------------------------------------------------------------+
 | Parameters       |     Range            | Default     | Description                                                                                          |
 +==================+======================+=============+======================================================================================================+
-|left_pad          | Int value            | 1           | Pad Type, 0:resistor 1:Straight 2:Bent 3:BentMirror.                                                 |
+|left_pad          | Int (0, 1, 2, 3)     | 1           | Pad Type, 0:resistor 1:Straight 2:Bent 3:BentMirror.                                                 |
 +------------------+----------------------+-------------+------------------------------------------------------------------------------------------------------+
-|right_pad         | Int value            | 0           | Pad Type, 0:resistor 1:Straight 2:Bent 3:BentMirror.                                                 |
+|right_pad         | Int (0, 1, 2, 3)     | 0           | Pad Type, 0:resistor 1:Straight 2:Bent 3:BentMirror.                                                 |
 +------------------+----------------------+-------------+------------------------------------------------------------------------------------------------------+
 |offset_pad        | Float value          | 0           | Pad offset.                                                                                          |
 +------------------+----------------------+-------------+------------------------------------------------------------------------------------------------------+
 |arm_length        | PositiveFloat value  | 9000        | Arm length.                                                                                          |
 +------------------+----------------------+-------------+------------------------------------------------------------------------------------------------------+
 
-If all the parameters are set to default values, the device will have 3 ports for waveguide connection and 5 pins for electrical connection. The port and pin information is listed below.
+If all the parameters are set to default values, the device will have 2 ports for waveguide connection and 3 pins for electrical connection. The port and pin information is listed below.
 
 +----------------------+------------------------+------------------------+-------------+
 |      ports           |     waveguide type     | position               |   degrees   |
@@ -44,16 +44,16 @@ pm_y_1550_BB
 +------------------+----------------------+-------------+------------------------------------------------------------------------------------------------------+
 | Parameters       |     Range            | Default     | Description                                                                                          |
 +==================+======================+=============+======================================================================================================+
-|left_pad          | Int value            | 1           | Pad Type, 0:resistor 1:Straight 2:Bent 3:BentMirror.                                                 |
+|left_pad          | Int (0, 1, 2, 3)     | 1           | Pad Type, 0:resistor 1:Straight 2:Bent 3:BentMirror.                                                 |
 +------------------+----------------------+-------------+------------------------------------------------------------------------------------------------------+
-|right_pad         | Int value            | 0           | Pad Type, 0:resistor 1:Straight 2:Bent 3:BentMirror.                                                 |
+|right_pad         | Int (0, 1, 2, 3)     | 0           | Pad Type, 0:resistor 1:Straight 2:Bent 3:BentMirror.                                                 |
 +------------------+----------------------+-------------+------------------------------------------------------------------------------------------------------+
 |offset_pad        | Float value          | 0           | Pad offset.                                                                                          |
 +------------------+----------------------+-------------+------------------------------------------------------------------------------------------------------+
 |arm_length        | PositiveFloat value  | 9000        | Arm length.                                                                                          |
 +------------------+----------------------+-------------+------------------------------------------------------------------------------------------------------+
 
-If all the parameters are set to default values, the device will have 3 ports for waveguide connection and 5 pins for electrical connection. The port and pin information is listed below.
+If all the parameters are set to default values, the device will have 2 ports for waveguide connection and 3 pins for electrical connection. The port and pin information is listed below.
 
 +----------------------+------------------------+------------------------+-------------+
 |      ports           |     waveguide type     | position               |   degrees   |

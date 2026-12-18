@@ -8,18 +8,17 @@ micro_ring
 +----------------+----------------------+---------------------+-----------------------------------------------------+
 | Parameters     |     Range            |     Default         | Description                                         |
 +================+======================+=====================+=====================================================+
-|gap             | PositiveFloat value  | 0.7                 | Gap between straight waveguide and micro ring       |
+|gap             | PositiveFloat value  | 0.7                 | Gap between straight waveguide and micro ring.      |
 +----------------+----------------------+---------------------+-----------------------------------------------------+
-|R               | PositiveFloat value  |  300                | Radius of micro ring                                |
+|R               | PositiveFloat value  |  300                | Radius of micro ring.                               |
 +----------------+----------------------+---------------------+-----------------------------------------------------+
-|core_width      | PositiveFloat value  |  1.2                | Core width of waveguide                             |
+|core_width      | PositiveFloat value  |  1.2                | Core width of waveguide.                            |
 +----------------+----------------------+---------------------+-----------------------------------------------------+
-|cladding_width  | PositiveFloat value  |  7.2                | Cladding width of waveguide                         |
-+----------------+----------------------+---------------------+-----------------------------------------------------+
-|waveguide_type  | None                 | TECH.WG.RIB1.C.WIRE | Waveguide type.                                     |
+|cladding_width  | PositiveFloat value  |  7.2                | Cladding width of waveguide.                        |
 +----------------+----------------------+---------------------+-----------------------------------------------------+
 
-If all the parameters are set to default values, the device will have 3 ports for waveguide connection. The port information is listed below.
+
+If all the parameters are set to default values, the device will have 2 ports for waveguide connection. The port information is listed below.
 
 +-------------------+-----------------------------+-------------------------------+-------------+
 |     ports         | waveguide type              | position                      | degrees     |

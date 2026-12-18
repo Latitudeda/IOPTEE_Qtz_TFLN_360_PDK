@@ -1,6 +1,8 @@
 Waveguide Terminator
 #############################
 
+The C-band and O-band versions share the same fixed layout. Each has a single optical port with a core width of 1.2 µm. Select the version that matches the connected waveguide band.
+
 waveguide_terminator_O
 **********************************************************
 .. image:: ../images/waveguide_terminator_O.png

@@ -4,7 +4,7 @@
 
 project = 'IOPTEE_Qtz_TFLN_360 PDK documentation'
 copyright = '2025, Latitudeda.com'
-author = 'latitudeda.com'
+author = 'www.latitudeda.com'
 
 release = '1.1'
 version = '1.1'
